@@ -1,0 +1,143 @@
+.estilo_logo {
+    width: 100%;    /*Ajusta el ancho al 100% del contenedor */
+    max-width: 100px;    /* Establece un ancho de 60px*/
+    height: auto;
+    margin-right: 50px;
+    position: absolute;
+
+
+}
+
+.titulo_principal {
+
+    display: flex;
+    flex-direction: column;    /* uno debajo del otro */
+    align-items: center;    /* centra horizontal */
+    text-align: center;
+}
+
+
+
+.titulo {
+    margin: 0%;
+}
+
+.subtitulo {
+    margin: 0%;
+}
+
+.contenedor {
+    font-size: x-large;
+    height: 60vh;
+    overflow-y: auto;
+    border: 1px solid black;
+
+}
+
+#productos_id {
+    max-height: 50%;
+    width: 100%;
+    font-size: larger;
+}
+
+.titulo_cantidad {
+    width: 10%;
+
+}
+
+#carrito {
+   
+    font-size: larger;
+}
+
+.inputStyle{
+    font-size: xx-large; /*Da tamano de fuente al textbox*/
+    width: calc(100% - 8px); /*da el ancho del textbox */
+}
+
+.inputStyleButton{
+    height: 15vh; /* Da altura a 15% del maximo de la pantalla*/
+    width: 20dvh; /*Da ancho en un 20% del tamano dinamico de la pantalla*/
+    background-size: cover; /*Escala una imagen para que cubra el fondo*/
+    background-repeat: no-repeat; /*evita que una imagen se duplique*/
+    background-position: center; /*alinear una imagen de fondo exactamente en el centro horizontal y vertical de su elemento contenedor*/
+    cursor: pointer; /*para cambiar la apariencia del puntero del ratón a una mano señalando*/
+}
+
+#boton1{
+    background-image: url("../img/img1.png"); /*Selecciona una imagen dentro la carpeta*/
+    background-size: 70%; /*Da un tamano de  70%*/
+    background-position: center; /*posiciona la imagen en el centro*/
+    background-repeat: no-repeat; /*no permite repetir la imagen*/
+    padding: 10px; /*da una separacion de 10px alrededor de la imagen en el boton*/
+}
+
+#boton2{
+    background-image: url("../img/img2.png"); /*Selecciona una imagen dentro la carpeta*/
+    background-size: 70%; /*Da un tamano de  70%*/
+    background-position: center; /*posiciona la imagen en el centro*/
+    background-repeat: no-repeat; /*no permite repetir la imagen*/
+    padding: 10px; /*da una separacion de 10px alrededor de la imagen en el boton*/
+}
+
+#boton3{
+    background-image: url("../img/img3.png"); /*Selecciona una imagen dentro la carpeta*/
+    background-size: 70%; /*Da un tamano de  70%*/
+    background-position: center; /*posiciona la imagen en el centro*/
+    background-repeat: no-repeat; /*no permite repetir la imagen*/
+    padding: 10px; /*da una separacion de 10px alrededor de la imagen en el boton*/
+}
+
+#boton4{
+    background-image: url("../img/img4.png"); /*Selecciona una imagen dentro la carpeta*/
+    background-size: 70%; /*Da un tamano de  70%*/
+    background-position: center; /*posiciona la imagen en el centro*/
+    background-repeat: no-repeat; /*no permite repetir la imagen*/
+    padding: 10px; /*da una separacion de 10px alrededor de la imagen en el boton*/
+}
+
+#boton5{
+    background-image: url("../img/img5.png"); /*Selecciona una imagen dentro la carpeta*/
+    background-size: 70%; /*Da un tamano de  70%*/
+    background-position: center; /*posiciona la imagen en el centro*/
+    background-repeat: no-repeat; /*no permite repetir la imagen*/
+    padding: 10px; /*da una separacion de 10px alrededor de la imagen en el boton*/
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+td:first-child {
+    text-align: left;
+}
+/* Selecciona la columna 1 (Producto) tanto en encabezados (th) como en celdas (td) */
+#productos_id th:nth-child(1),
+#productos_id td:nth-child(1) {
+    width: 50%;          /* La columna Producto ocupará el 50% del ancho total de la tabla */
+    text-align: left;    /* Alinea el texto hacia la izquierda (mejor para nombres largos) */
+}
+
+/* Selecciona la columna 2 (Precio) */
+#productos_id th:nth-child(2),
+#productos_id td:nth-child(2) {
+    width: 15%;          /* La columna Precio ocupará el 15% del ancho de la tabla */
+}
+
+/* Selecciona la columna 3 (Cantidad) */
+#productos_id th:nth-child(3),
+#productos_id td:nth-child(3) {
+    width: 15%;          /* La columna Cantidad ocupará el 15% del ancho de la tabla */
+}
+
+/* Selecciona la columna 4 (Total) */
+#productos_id th:nth-child(4),
+#productos_id td:nth-child(4) {
+    width: 20%;          /* La columna Total ocupará el 20% del ancho de la tabla */
+}
